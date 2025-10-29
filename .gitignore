@@ -1,0 +1,67 @@
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Distribution / packaging
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Virtual environments
+venv/
+env/
+ENV/
+
+# IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Temporary files
+*.tmp
+*.temp
+*~
+
+# Log files
+*.log
+
+# Data files (if sensitive)
+# Uncomment if you don't want to track data files
+# *.csv
+# *.xlsx
+# *.json
+
+# Model files (if large)
+*.pkl
+*.joblib
+*.h5
+
+# Plots and outputs
+plots/
+outputs/
+results/
+
+# Environment variables
+.env
